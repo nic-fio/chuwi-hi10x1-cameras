@@ -1,0 +1,2 @@
+#vmlinuz initrd=initrd.img boot=live quiet hostname=CHUWI
+vmlinuz initrd=initrd.img root=UUID=00000000-0000-0000-0000-000000000000 rw quiet hostname=CHUWI
