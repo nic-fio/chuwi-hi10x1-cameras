@@ -1,0 +1,83 @@
+From efba9d3e6a040389041bd1d368849236985e643d Mon Sep 17 00:00:00 2001
+From: Nicola Fiorillo <nicfio@gmail.com>
+Date: Fri, 9 Oct 2026 18:29:02 +0000
+Subject: [PATCH v2 0/5] media: Add GalaxyCore GC5035 and GC8034 sensor drivers
+
+This series adds drivers for the GalaxyCore GC5035 and GC8034 sensors,
+the front and back cameras of the CHUWI Hi10 X1 tablet with IPU6, and the
+matching ipu-bridge entries.
+
+Hi Laurent, after reading your message, this is what I did:
+
+ - No mode tables: the geometry is no longer in the register table, the
+   readout window and the output crop are computed from the crop rectangle
+   every time streaming starts.
+ - Crop through the CROP selection. Vertically it is an analog crop (the
+   readout window gets smaller and the frame gets shorter: the GC5035 at
+   640x480 runs at up to 106 fps). Horizontally it is the sensor output
+   crop, because narrowing the readout window horizontally gives black
+   images on the GC5035, and on the GC8034 the column start register gives
+   corrupted images at most values.
+ - No binning. On the GC5035 it works, but the vendor sequence changes the
+   PLL and the MIPI timing, and I don't know the link frequency in that
+   mode, so I couldn't report a correct LINK_FREQ. On the GC8034 I only
+   found it in 2-lane vendor sequences; with 4 lanes it breaks the CSI-2
+   stream.
+ - I put the crop in patches 4 and 5, separately, after the IMX908
+   discussion about postponing it until the common raw sensor model
+   (<20261001133138.GM944070@killaraus.ideasonboard.com>). If you want to
+   do the same here, patches 1-3 stand on their own, at a fixed resolution
+   like v1.
+ - I don't have datasheets for these sensors, so I measured everything on
+   the tablet: the areas that give image data (2608x1964 and 3282x2500,
+   reported as NATIVE_SIZE and CROP_BOUNDS: they are not the physical
+   arrays),
+   the default crop (the same as v1: same image), the timing model (which
+   corrected the GC8034 PIXEL_RATE to 256 MHz) and the size limits.
+ - Testing: v4l2-compliance from git, 54/54 with no warnings on both, a
+   set of crop tests in two test sessions (rectangle, timing, position to
+   the pixel), libcamera 60/60 frames, and W=1, sparse, smatch, checkpatch
+   and coccinelle clean on every patch. The test scripts and the raw
+   measurements are available if useful.
+ - Changes since v1:
+   - patches 1 and 2: geometry removed from the register table and
+     computed from the crop, all written as 16-bit values; NATIVE_SIZE and
+     CROP_BOUNDS are the measured area instead of the vendor readout
+     window; the default exposure no longer exceeds the maximum when
+     VBLANK is reduced; GC8034: PIXEL_RATE set to 256 MHz and the blanking
+     register computed from VBLANK.
+   - patch 3: added Dan's Reviewed-by.
+   - patches 4 and 5: new.
+ - I used an LLM (Claude) for the code and to plan and analyse the tests,
+   as stated in the tags; the measurements were all taken on the tablet.
+   The English of this letter is translated from my Italian.
+
+Nicola
+
+v4l2-compliance (git 1616bf9e3c81, -z PCI:0000:00:05.0 -u <subdev>):
+
+DA COMPLETARE lunedi' con l'output della prova rifatta sui moduli finali
+
+
+Nicola Fiorillo (5):
+  media: i2c: Add GC5035 image sensor driver
+  media: i2c: Add GC8034 image sensor driver
+  media: ipu-bridge: Add GalaxyCore GC5035 and GC8034
+  media: i2c: gc5035: Add crop support
+  media: i2c: gc8034: Add crop support
+
+ MAINTAINERS                          |   12 +
+ drivers/media/i2c/Kconfig            |   20 +
+ drivers/media/i2c/Makefile           |    2 +
+ drivers/media/i2c/gc5035.c           | 1135 +++++++++++++++++++++++++
+ drivers/media/i2c/gc8034.c           | 1156 ++++++++++++++++++++++++++
+ drivers/media/pci/intel/ipu-bridge.c |    4 +
+ 6 files changed, 2329 insertions(+)
+ create mode 100644 drivers/media/i2c/gc5035.c
+ create mode 100644 drivers/media/i2c/gc8034.c
+
+
+base-commit: 8e26d4c20ed218db6c3123480a4a4e2545680566
+-- 
+2.47.3
+

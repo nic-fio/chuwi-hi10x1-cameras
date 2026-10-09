@@ -1,4 +1,8 @@
-Subject: [PATCH v2 0/5] media: i2c: Add GalaxyCore GC5035 and GC8034 sensor drivers
+Subject: [PATCH v2 0/5] media: Add GalaxyCore GC5035 and GC8034 sensor drivers
+
+This series adds drivers for the GalaxyCore GC5035 and GC8034 sensors,
+the front and back cameras of the CHUWI Hi10 X1 tablet with IPU6, and the
+matching ipu-bridge entries.
 
 Hi Laurent, after reading your message, this is what I did:
 
