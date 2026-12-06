@@ -1,0 +1,38 @@
+[20:49:36] tolgo /lib/modules/7.4.0-rc1-intelcam-debug-sosp+/updates/gc5035.ko
+[20:49:36] tolgo /lib/modules/7.4.0-rc1-intelcam-debug-sosp+/updates/gc8034.ko
+[20:49:41] ricarico gc8034 del kernel
+gc8034: modulo del kernel ricaricato
+[20:49:41] ricarico gc5035 del kernel
+gc5035: modulo del kernel ricaricato
+[20:49:41] gc8034 caricato: build-id 1c60fb865fc50e355e05c3fb3e9430b4d42f21bd (atteso 1c60fb865fc50e355e05c3fb3e9430b4d42f21bd da /lib/modules/7.4.0-rc1-intelcam-debug-sosp+/kernel/drivers/media/i2c/gc8034.ko.xz)
+[20:49:41] gc5035 caricato: build-id f2c13e2367460ea7639309a2d913236a45a423fc (atteso f2c13e2367460ea7639309a2d913236a45a423fc da /lib/modules/7.4.0-rc1-intelcam-debug-sosp+/kernel/drivers/media/i2c/gc5035.ko.xz)
+[20:49:41] subdev dw9714: /dev/v4l-subdev6
+[20:49:41] === caso A: nulla aperto ===
+[20:49:41] stato A-prima: i2c-GCTI8034:00: active i2c-GCTI8034:00-VCM: suspended i2c-GCTI5035:00: suspended 
+[20:49:41] sospendo (A)
+[20:50:04] risveglio (A): exit 0, suspend_stats/success 2 -> 3
+[20:50:06] stato A-dopo: i2c-GCTI8034:00: suspended i2c-GCTI8034:00-VCM: suspended i2c-GCTI5035:00: suspended 
+[20:50:06] cattura gc8034 (A)
+[20:50:06]   gc8034 (A): OK (exit 0, 79902720 byte su 79902720)
+[20:50:06] cattura gc5035 (A)
+[20:50:07]   gc5035 (A): OK (exit 0, 50388480 byte su 50388480)
+[20:50:07] === caso B: subdev dw9714 aperto (/dev/v4l-subdev6) ===
+[20:50:07] stato B-prima: i2c-GCTI8034:00: active i2c-GCTI8034:00-VCM: suspended i2c-GCTI5035:00: active 
+[20:50:08] stato B-aperto: i2c-GCTI8034:00: active i2c-GCTI8034:00-VCM: active i2c-GCTI5035:00: suspended 
+[20:50:18] consumo a subdev aperto: 2812 mW
+[20:50:18] sospendo (B)
+[20:50:41] risveglio (B): exit 0, suspend_stats/success 3 -> 4
+[20:50:43] stato B-dopo: i2c-GCTI8034:00: active i2c-GCTI8034:00-VCM: active i2c-GCTI5035:00: suspended 
+[20:50:43] cattura gc8034 (B)
+[20:50:44]   gc8034 (B): OK (exit 0, 79902720 byte su 79902720)
+[20:50:44] cattura gc5035 (B)
+[20:50:44]   gc5035 (B): OK (exit 0, 50388480 byte su 50388480)
+[20:50:44] subdev chiuso, attendo 5 s per l'autosuspend
+[20:50:49] stato B-chiuso: i2c-GCTI8034:00: suspended i2c-GCTI8034:00-VCM: suspended i2c-GCTI5035:00: suspended 
+[20:50:59] consumo a subdev chiuso: 2812 mW
+[20:50:59] === caso C: gc8034 a VCM chiuso, dopo B ===
+[20:51:00] stato C-prima: i2c-GCTI8034:00: suspended i2c-GCTI8034:00-VCM: suspended i2c-GCTI5035:00: suspended 
+[20:51:00] cattura gc8034 (C)
+[20:51:00]   gc8034 (C): OK (exit 0, 79902720 byte su 79902720)
+[20:51:00] stato C-dopo: i2c-GCTI8034:00: active i2c-GCTI8034:00-VCM: suspended i2c-GCTI5035:00: suspended 
+[20:51:00] risultati in /home/nicfio/Documenti/INTEL-CAMERA/data/sospensione-con-20261206-204936

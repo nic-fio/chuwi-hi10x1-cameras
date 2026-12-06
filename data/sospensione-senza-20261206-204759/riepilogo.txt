@@ -1,0 +1,19 @@
+Prova sospensione, variante: senza (2026-12-06 20:49:29)
+kernel: 7.4.0-rc1-intelcam-debug-sosp+
+gc8034 build-id: df64507130d61beff3b629fdcf5d4535d0cf4198
+gc5035 build-id: a0e7ac82fc94c13f8ec9f8d92e90c0015ccfb311
+
+A gc8034: OK (exit 0, 79902720/79902720 byte)
+A gc5035: OK (exit 0, 50388480/50388480 byte)
+B gc8034: KO (exit 0, 0/79902720 byte)
+B gc5035: OK (exit 0, 50388480/50388480 byte)
+C gc8034: OK (exit 0, 79902720/79902720 byte)
+
+dmesg-A.txt: 'Error writing reg' = 0, '-121' = 0
+dmesg-B.txt: 'Error writing reg' = 1, '-121' = 2
+dmesg-C.txt: 'Error writing reg' = 0, '-121' = 0
+
+consumo con VCM aperto: 2812 mW
+consumo con VCM chiuso: 2812 mW
+
+atteso: senza -> B gc8034 KO con -121; con -> tutto OK

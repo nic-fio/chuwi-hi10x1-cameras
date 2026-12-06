@@ -1,0 +1,3 @@
+i2c-GCTI8034:00: active
+i2c-GCTI8034:00-VCM: suspended
+i2c-GCTI5035:00: suspended

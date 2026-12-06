@@ -1,0 +1,4 @@
+gc5035 3-003f -> Intel IPU6 CSI2 2 -> Intel IPU6 ISYS Capture 16 (/dev/video16)
+<<<<<
+/home/nicfio/Documenti/INTEL-CAMERA/data/sospensione-con-20261206-204936/A-gc5035.raw — 50388480 byte, 5 fotogrammi da 2592x1944
+per guardarli:  scripts/raw-to-png.py /home/nicfio/Documenti/INTEL-CAMERA/data/sospensione-con-20261206-204936/A-gc5035.raw 2592 1944 grbg

@@ -1554,3 +1554,28 @@ in risposta a `<asdz93f28oRR-WPu@kekkonen.localdomain>` (Sakari sulla v3 2/2:
 Laurent, grazie a tutti e due per la review. Nessun annuncio dei driver, che
 partiranno come serie a sé (docs/13). In Gmail è nel thread giusto; su lore
 non ancora indicizzata alle 15:57.
+
+## 12-13 ottobre 2026: driver v2 ritirati (registrato il 6 dicembre)
+
+Thread della v2 dei driver (lettera `<20261012143443.34897-1-nicfio@gmail.com>`,
+agganciata al thread della v1):
+- 12/10 22:17, Laurent: lettera troppo lunga, «ditch the LLM and rewrite it
+  manually»; la serie così non è revisionabile; anche messaggi di commit e
+  commenti da riscrivere a mano.
+- 13/10 04:08, Nic: non sono ingegnere e non parlo inglese; il materiale è su
+  github.com/nic-fio/chuwi-hi10x1-cameras.
+- 13/10 06:01, Laurent: la traduzione va bene, inviare codice che non si
+  capisce no.
+- 13/10 13:56, Nic: «I am withdrawing this series (and the v4l2-subdev fix
+  as well)».
+
+Il 14/11 Sakari ha preso comunque le due patch ipu-bridge (3/7 e 6/7) in
+media next. Controllo del 6/12 (Gmail, anche spam e cestino, e lore): nessun
+altro messaggio dopo il 13/10.
+
+**Decisione di Nic, 6/12: nessuna v3 in lista.** Le altre cinque patch
+(driver, crop, binning) restano ritirate. Il ritiro non era scritto in questo
+diario e il piano del 6/12 per la v3 era partito dall'idea sbagliata di una
+serie ancora in revisione.
+Nic resta disponibile: se dalla lista chiedono qualcosa (per esempio sulle
+patch ipu-bridge già in next), si risponde, sempre con testo approvato da lui.

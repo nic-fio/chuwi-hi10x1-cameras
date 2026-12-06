@@ -1,0 +1,36 @@
+[20:47:59] installo gc8034-senza.ko
+gc8034: v2 caricato
+[20:48:05] installo gc5035-senza.ko
+gc5035: v2 caricato
+[20:48:10] gc8034 caricato: build-id df64507130d61beff3b629fdcf5d4535d0cf4198 (atteso df64507130d61beff3b629fdcf5d4535d0cf4198 da /home/nicfio/kernel-prova/prova-sosp/gc8034-senza.ko)
+[20:48:10] gc5035 caricato: build-id a0e7ac82fc94c13f8ec9f8d92e90c0015ccfb311 (atteso a0e7ac82fc94c13f8ec9f8d92e90c0015ccfb311 da /home/nicfio/kernel-prova/prova-sosp/gc5035-senza.ko)
+[20:48:10] subdev dw9714: /dev/v4l-subdev6
+[20:48:10] === caso A: nulla aperto ===
+[20:48:10] stato A-prima: i2c-GCTI8034:00: active i2c-GCTI8034:00-VCM: suspended i2c-GCTI5035:00: suspended 
+[20:48:10] sospendo (A)
+[20:48:32] risveglio (A): exit 0, suspend_stats/success 0 -> 1
+[20:48:34] stato A-dopo: i2c-GCTI8034:00: suspended i2c-GCTI8034:00-VCM: suspended i2c-GCTI5035:00: suspended 
+[20:48:34] cattura gc8034 (A)
+[20:48:34]   gc8034 (A): OK (exit 0, 79902720 byte su 79902720)
+[20:48:34] cattura gc5035 (A)
+[20:48:35]   gc5035 (A): OK (exit 0, 50388480 byte su 50388480)
+[20:48:35] === caso B: subdev dw9714 aperto (/dev/v4l-subdev6) ===
+[20:48:35] stato B-prima: i2c-GCTI8034:00: active i2c-GCTI8034:00-VCM: suspended i2c-GCTI5035:00: active 
+[20:48:36] stato B-aperto: i2c-GCTI8034:00: active i2c-GCTI8034:00-VCM: active i2c-GCTI5035:00: active 
+[20:48:46] consumo a subdev aperto: 2812 mW
+[20:48:46] sospendo (B)
+[20:49:09] risveglio (B): exit 0, suspend_stats/success 1 -> 2
+[20:49:11] stato B-dopo: i2c-GCTI8034:00: active i2c-GCTI8034:00-VCM: active i2c-GCTI5035:00: suspended 
+[20:49:11] cattura gc8034 (B)
+[20:49:13]   gc8034 (B): KO (exit 0, 0 byte su 79902720)
+[20:49:13] cattura gc5035 (B)
+[20:49:13]   gc5035 (B): OK (exit 0, 50388480 byte su 50388480)
+[20:49:13] subdev chiuso, attendo 5 s per l'autosuspend
+[20:49:19] stato B-chiuso: i2c-GCTI8034:00: suspended i2c-GCTI8034:00-VCM: suspended i2c-GCTI5035:00: suspended 
+[20:49:29] consumo a subdev chiuso: 2812 mW
+[20:49:29] === caso C: gc8034 a VCM chiuso, dopo B ===
+[20:49:29] stato C-prima: i2c-GCTI8034:00: suspended i2c-GCTI8034:00-VCM: suspended i2c-GCTI5035:00: suspended 
+[20:49:29] cattura gc8034 (C)
+[20:49:29]   gc8034 (C): OK (exit 0, 79902720 byte su 79902720)
+[20:49:29] stato C-dopo: i2c-GCTI8034:00: active i2c-GCTI8034:00-VCM: suspended i2c-GCTI5035:00: suspended 
+[20:49:29] risultati in /home/nicfio/Documenti/INTEL-CAMERA/data/sospensione-senza-20261206-204759

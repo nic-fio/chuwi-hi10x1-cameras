@@ -1,0 +1,394 @@
+[  331.700091] PROVA-SOSP senza 5506 1796586526 caso B
+[  331.707875] PM: suspend entry (deep)
+[  331.734888] Filesystems sync: 0.026 seconds
+[  331.853517] Freezing user space processes
+[  331.856734] Freezing user space processes completed (elapsed 0.003 seconds)
+[  331.856752] OOM killer disabled.
+[  331.856756] Freezing remaining freezable tasks
+[  331.857964] Freezing remaining freezable tasks completed (elapsed 0.001 seconds)
+[  331.858133] printk: Suspending console(s) (use no_console_suspend to debug)
+[  331.890297] wlan0: deauthenticating from xx:xx:xx:xx:xx:xx by local choice (Reason: 3=DEAUTH_LEAVING)
+[  331.920801] sd 1:0:0:0: [sda] Synchronizing SCSI cache
+[  331.921861] ata2.00: Entering standby power mode
+[  331.991274] ACPI: EC: interrupt blocked
+[  332.003647] ACPI: PM: Preparing to enter system sleep state S3
+[  332.004387] ACPI: EC: event blocked
+[  332.004389] ACPI: EC: EC stopped
+[  332.004389] ACPI: PM: Saving platform NVS memory
+[  332.004444] Disabling non-boot CPUs ...
+[  332.005898] smpboot: CPU 3 is now offline
+[  332.008265] smpboot: CPU 2 is now offline
+[  332.010098] smpboot: CPU 1 is now offline
+[  332.017198] ACPI: PM: Low-level resume complete
+[  332.017410] ACPI: EC: EC started
+[  332.017410] ACPI: PM: Restoring platform NVS memory
+[  332.018880] Enabling non-boot CPUs ...
+[  332.018905] smpboot: Booting Node 0 Processor 1 APIC 0x2
+[  332.020081] CPU1 is up
+[  332.020101] smpboot: Booting Node 0 Processor 2 APIC 0x4
+[  332.021293] CPU2 is up
+[  332.021309] smpboot: Booting Node 0 Processor 3 APIC 0x6
+[  332.022526] CPU3 is up
+[  332.022924] ACPI: PM: Waking up from system sleep state S3
+[  332.027404] ACPI: EC: interrupt unblocked
+[  332.057887] intel-ipu6 0000:00:05.0: IPU6 in secure mode
+[  332.058590] ACPI: EC: event unblocked
+[  332.061626] intel-ipu6 0000:00:05.0: Sending BOOT_LOAD to CSE
+[  332.080770] intel-ipu6 0000:00:05.0: Sending AUTHENTICATE_RUN to CSE
+[  332.151019] intel-ipu6 0000:00:05.0: CSE authenticate_run done
+[  332.372179] ata1: SATA link down (SStatus 4 SControl 300)
+[  332.372270] ata2: SATA link up 6.0 Gbps (SStatus 133 SControl 300)
+[  332.377245] sd 1:0:0:0: [sda] Starting disk
+[  332.383107] ata2.00: configured for UDMA/133
+[  332.384686] ahci 0000:00:17.0: port does not support device sleep
+[  332.562283] i915 0000:00:02.0: [drm] *ERROR* Port F/TC#3: timeout waiting for PHY ready
+[  332.562417] ------------[ cut here ]------------
+[  332.562421] i915 0000:00:02.0: [drm] drm_WARN_ON(tc->mode == TC_PORT_LEGACY)
+[  332.562425] WARNING: drivers/gpu/drm/i915/display/intel_tc.c:933 at adlp_tc_phy_connect+0x110/0x1e0 [i915], CPU#1: kworker/u16:10/5673
+[  332.562979] Modules linked in: gc5035(E) gc8034(E) snd_seq_dummy(E) snd_hrtimer(E) snd_seq(E) snd_seq_device(E) xe(E) snd_hda_codec_intelhdmi(E) snd_hda_codec_hdmi(E) drm_gpuvm(E) drm_gpusvm_helper(E) gpu_sched(E) drm_ttm_helper(E) drm_exec(E) drm_suballoc_helper(E) snd_hda_codec_alc269(E) snd_hda_codec_realtek_lib(E) snd_hda_scodec_component(E) snd_hda_codec_generic(E) nft_chain_nat(E) nf_nat(E) nf_conntrack(E) nf_defrag_ipv6(E) nf_defrag_ipv4(E) ip6t_REJECT(E) nf_reject_ipv6(E) ipt_REJECT(E) nf_reject_ipv4(E) xt_multiport(E) xt_cgroup(E) xt_mark(E) xt_owner(E) xt_tcpudp(E) nft_compat(E) nf_tables(E) uhid(E) rfcomm(E) algif_hash(E) algif_skcipher(E) af_alg(E) snd_hda_intel(E) bnep(E) snd_sof_pci_intel_tgl(E) snd_sof_pci_intel_cnl(E) snd_sof_intel_hda_generic(E) soundwire_intel(E) soundwire_generic_allocation(E) snd_sof_intel_hda_sdw_bpt(E) snd_sof_intel_hda_common(E) snd_soc_hdac_hda(E) snd_sof_intel_hda_mlink(E) snd_sof_intel_hda(E) soundwire_cadence(E) snd_sof_pci(E) snd_sof_xtensa_dsp(E) snd_soc_sdw_utils(E)
+[  332.563089]  snd_sof(E) iwlmvm(E) snd_sof_utils(E) snd_soc_acpi_intel_match(E) snd_soc_acpi_intel_sdca_quirks(E) snd_soc_acpi(E) crc8(E) intel_rapl_msr(E) soundwire_bus(E) x86_pkg_temp_thermal(E) snd_soc_sdca(E) binfmt_misc(E) intel_powerclamp(E) mac80211(E) coretemp(E) snd_soc_avs(E) kvm_intel(E) snd_soc_hda_codec(E) snd_hda_ext_core(E) i915(E) snd_hda_codec(E) libarc4(E) kvm(E) dw9714(E) snd_hda_core(E) snd_intel_dspcfg(E) snd_intel_sdw_acpi(E) snd_hwdep(E) intel_ipu6_isys(E) iwlwifi(E) snd_soc_core(E) irqbypass(E) btusb(E) videobuf2_dma_sg(E) btmtk(E) aesni_intel(E) videobuf2_memops(E) gf128mul(E) btrtl(E) drm_panel(E) videobuf2_v4l2(E) snd_compress(E) btbcm(E) btintel(E) drm_buddy(E) rapl(E) snd_pcm_dmaengine(E) videobuf2_common(E) ttm(E) intel_cstate(E) mei_hdcp(E) mei_pxp(E) cfg80211(E) snd_pcm(E) bluetooth(E) drm_display_helper(E) intel_uncore(E) snd_timer(E) mei_me(E) cec(E) snd(E) v4l2_cci(E) processor_thermal_device_pci(E) v4l2_fwnode(E) processor_thermal_device(E) pcspkr(E) v4l2_async(E) ecdh_generic(E)
+[  332.563210]  wmi_bmof(E) soundcore(E) da280(E) mei(E) intel_skl_int3472_tps68470(E) rfkill(E) rc_core(E) industrialio(E) videodev(E) processor_thermal_wt_hint(E) intel_pmc_core(E) platform_temperature_control(E) drm_client_lib(E) processor_thermal_soc_slider(E) processor_thermal_rfim(E) pmt_telemetry(E) processor_thermal_rapl(E) soc_button_array(E) pmt_discovery(E) drm_kms_helper(E) intel_rapl_common(E) pmt_class(E) processor_thermal_wt_req(E) intel_pmc_ssram_telemetry(E) processor_thermal_power_floor(E) mc(E) intel_pmc_pwrm_telemetry(E) processor_thermal_mbox(E) intel_hid(E) int3400_thermal(E) int340x_thermal_zone(E) acpi_thermal_rel(E) sparse_keymap(E) intel_skl_int3472_discrete(E) intel_skl_int3472_common(E) intel_ipu6(E) acpi_tad(E) acpi_pad(E) i2c_algo_bit(E) ipu_bridge(E) igen6_edac(E) joydev(E) intel_vsec(E) ac(E) button(E) evdev(E) sg(E) parport_pc(E) ppdev(E) lp(E) drm(E) parport(E) efi_pstore(E) configfs(E) efivarfs(E) ip_tables(E) x_tables(E) autofs4(E) ext4(E) crc16(E) mbcache(E) jbd2(E) hid_multitouch(E)
+[  332.563323]  hid_generic(E) usbhid(E) hid(E) sd_mod(E) spi_pxa2xx_platform(E) dw_dmac(E) ahci(E) xhci_pci(E) dw_dmac_core(E) spi_pxa2xx_core(E) libahci(E) xhci_hcd(E) libata(E) iTCO_wdt(E) intel_pmc_bxt(E) watchdog(E) usbcore(E) scsi_mod(E) serio_raw(E) video(E) intel_ish_ipc(E) i2c_i801(E) intel_lpss_pci(E) i2c_smbus(E) intel_ishtp(E) intel_lpss(E) idma64(E) scsi_common(E) usb_common(E) wmi(E) battery(E) pinctrl_alderlake(E) [last unloaded: gc5035(E)]
+[  332.563389] CPU: 1 UID: 0 PID: 5673 Comm: kworker/u16:10 Tainted: G        W   E       7.4.0-rc1-intelcam-debug-sosp+ #1 PREEMPT(lazy) 
+[  332.563402] Tainted: [W]=WARN, [E]=UNSIGNED_MODULE
+[  332.563405] Hardware name: CHUWI Innovation And Technology(ShenZhen)co.,Ltd Hi10 X1/Default string, BIOS SA10C.N1195.24071902.014 09/20/2024
+[  332.563410] Workqueue: async async_run_entry_fn
+[  332.563424] RIP: 0010:adlp_tc_phy_connect+0x11a/0x1e0 [i915]
+[  332.563847] Code: 48 8b 7f 08 4c 8b 77 50 4d 85 f6 0f 84 d7 00 00 00 e8 ba 04 b4 c4 48 89 c6 48 8d 3d e0 94 29 00 48 c7 c1 38 b4 b5 c1 4c 89 f2 <67> 48 0f b9 3a 48 8b 03 4c 8b 30 4d 85 f6 74 0b 4c 89 f7 e8 9e 02
+[  332.563852] RSP: 0000:ffffd317c04e7ca8 EFLAGS: 00010282
+[  332.563858] RAX: ffffffffc1b7a6a9 RBX: ffff8dafc4c11200 RCX: ffffffffc1b5b438
+[  332.563862] RDX: ffff8dafc20a8460 RSI: ffffffffc1b7a6a9 RDI: ffffffffc1a057a0
+[  332.563866] RBP: ffff8dafc5ce0000 R08: 0000000000000000 R09: ffff8dafc5ce0000
+[  332.563869] R10: ffffd317c04e78d8 R11: 0000000000000002 R12: 0000000000000019
+[  332.563872] R13: 0000000000000001 R14: ffff8dafc20a8460 R15: 0000000000000001
+[  332.563876] FS:  0000000000000000(0000) GS:ffff8db1af8a3000(0000) knlGS:0000000000000000
+[  332.563880] CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+[  332.563884] CR2: 0000000000000000 CR3: 0000000032622001 CR4: 0000000000f72ef0
+[  332.563888] PKRU: 55555554
+[  332.563891] Call Trace:
+[  332.563899]  <TASK>
+[  332.563905]  intel_tc_port_reset_mode+0x23f/0x380 [i915]
+[  332.564278]  intel_tc_port_init_mode+0x131/0x290 [i915]
+[  332.564627]  drm_mode_config_reset+0x18f/0x270 [drm]
+[  332.564767]  i915_drm_resume+0x148/0x160 [i915]
+[  332.564964]  ? __pfx_pci_pm_resume+0x10/0x10
+[  332.564971]  dpm_run_callback+0x4d/0x140
+[  332.564981]  device_resume+0xdb/0x1f0
+[  332.564987]  async_resume+0x1d/0x30
+[  332.564992]  async_run_entry_fn+0x34/0x150
+[  332.564999]  process_one_work+0x1cb/0x3a0
+[  332.565006]  worker_thread+0x1af/0x320
+[  332.565011]  ? __pfx_worker_thread+0x10/0x10
+[  332.565015]  kthread+0xe9/0x120
+[  332.565021]  ? __pfx_kthread+0x10/0x10
+[  332.565027]  ret_from_fork+0x2bc/0x350
+[  332.565036]  ? __pfx_kthread+0x10/0x10
+[  332.565041]  ret_from_fork_asm+0x1a/0x30
+[  332.565053]  </TASK>
+[  332.565055] ---[ end trace 0000000000000000 ]---
+[  333.067006] ------------[ cut here ]------------
+[  333.067018] i915 0000:00:02.0: [drm] drm_WARN_ON(val == 0xffffffff)
+[  333.067024] WARNING: drivers/gpu/drm/i915/display/intel_tc.c:315 at get_pin_assignment+0x1ae/0x220 [i915], CPU#1: kworker/u16:10/5673
+[  333.067563] Modules linked in: gc5035(E) gc8034(E) snd_seq_dummy(E) snd_hrtimer(E) snd_seq(E) snd_seq_device(E) xe(E) snd_hda_codec_intelhdmi(E) snd_hda_codec_hdmi(E) drm_gpuvm(E) drm_gpusvm_helper(E) gpu_sched(E) drm_ttm_helper(E) drm_exec(E) drm_suballoc_helper(E) snd_hda_codec_alc269(E) snd_hda_codec_realtek_lib(E) snd_hda_scodec_component(E) snd_hda_codec_generic(E) nft_chain_nat(E) nf_nat(E) nf_conntrack(E) nf_defrag_ipv6(E) nf_defrag_ipv4(E) ip6t_REJECT(E) nf_reject_ipv6(E) ipt_REJECT(E) nf_reject_ipv4(E) xt_multiport(E) xt_cgroup(E) xt_mark(E) xt_owner(E) xt_tcpudp(E) nft_compat(E) nf_tables(E) uhid(E) rfcomm(E) algif_hash(E) algif_skcipher(E) af_alg(E) snd_hda_intel(E) bnep(E) snd_sof_pci_intel_tgl(E) snd_sof_pci_intel_cnl(E) snd_sof_intel_hda_generic(E) soundwire_intel(E) soundwire_generic_allocation(E) snd_sof_intel_hda_sdw_bpt(E) snd_sof_intel_hda_common(E) snd_soc_hdac_hda(E) snd_sof_intel_hda_mlink(E) snd_sof_intel_hda(E) soundwire_cadence(E) snd_sof_pci(E) snd_sof_xtensa_dsp(E) snd_soc_sdw_utils(E)
+[  333.067675]  snd_sof(E) iwlmvm(E) snd_sof_utils(E) snd_soc_acpi_intel_match(E) snd_soc_acpi_intel_sdca_quirks(E) snd_soc_acpi(E) crc8(E) intel_rapl_msr(E) soundwire_bus(E) x86_pkg_temp_thermal(E) snd_soc_sdca(E) binfmt_misc(E) intel_powerclamp(E) mac80211(E) coretemp(E) snd_soc_avs(E) kvm_intel(E) snd_soc_hda_codec(E) snd_hda_ext_core(E) i915(E) snd_hda_codec(E) libarc4(E) kvm(E) dw9714(E) snd_hda_core(E) snd_intel_dspcfg(E) snd_intel_sdw_acpi(E) snd_hwdep(E) intel_ipu6_isys(E) iwlwifi(E) snd_soc_core(E) irqbypass(E) btusb(E) videobuf2_dma_sg(E) btmtk(E) aesni_intel(E) videobuf2_memops(E) gf128mul(E) btrtl(E) drm_panel(E) videobuf2_v4l2(E) snd_compress(E) btbcm(E) btintel(E) drm_buddy(E) rapl(E) snd_pcm_dmaengine(E) videobuf2_common(E) ttm(E) intel_cstate(E) mei_hdcp(E) mei_pxp(E) cfg80211(E) snd_pcm(E) bluetooth(E) drm_display_helper(E) intel_uncore(E) snd_timer(E) mei_me(E) cec(E) snd(E) v4l2_cci(E) processor_thermal_device_pci(E) v4l2_fwnode(E) processor_thermal_device(E) pcspkr(E) v4l2_async(E) ecdh_generic(E)
+[  333.067796]  wmi_bmof(E) soundcore(E) da280(E) mei(E) intel_skl_int3472_tps68470(E) rfkill(E) rc_core(E) industrialio(E) videodev(E) processor_thermal_wt_hint(E) intel_pmc_core(E) platform_temperature_control(E) drm_client_lib(E) processor_thermal_soc_slider(E) processor_thermal_rfim(E) pmt_telemetry(E) processor_thermal_rapl(E) soc_button_array(E) pmt_discovery(E) drm_kms_helper(E) intel_rapl_common(E) pmt_class(E) processor_thermal_wt_req(E) intel_pmc_ssram_telemetry(E) processor_thermal_power_floor(E) mc(E) intel_pmc_pwrm_telemetry(E) processor_thermal_mbox(E) intel_hid(E) int3400_thermal(E) int340x_thermal_zone(E) acpi_thermal_rel(E) sparse_keymap(E) intel_skl_int3472_discrete(E) intel_skl_int3472_common(E) intel_ipu6(E) acpi_tad(E) acpi_pad(E) i2c_algo_bit(E) ipu_bridge(E) igen6_edac(E) joydev(E) intel_vsec(E) ac(E) button(E) evdev(E) sg(E) parport_pc(E) ppdev(E) lp(E) drm(E) parport(E) efi_pstore(E) configfs(E) efivarfs(E) ip_tables(E) x_tables(E) autofs4(E) ext4(E) crc16(E) mbcache(E) jbd2(E) hid_multitouch(E)
+[  333.067898]  hid_generic(E) usbhid(E) hid(E) sd_mod(E) spi_pxa2xx_platform(E) dw_dmac(E) ahci(E) xhci_pci(E) dw_dmac_core(E) spi_pxa2xx_core(E) libahci(E) xhci_hcd(E) libata(E) iTCO_wdt(E) intel_pmc_bxt(E) watchdog(E) usbcore(E) scsi_mod(E) serio_raw(E) video(E) intel_ish_ipc(E) i2c_i801(E) intel_lpss_pci(E) i2c_smbus(E) intel_ishtp(E) intel_lpss(E) idma64(E) scsi_common(E) usb_common(E) wmi(E) battery(E) pinctrl_alderlake(E) [last unloaded: gc5035(E)]
+[  333.067958] CPU: 1 UID: 0 PID: 5673 Comm: kworker/u16:10 Tainted: G        W   E       7.4.0-rc1-intelcam-debug-sosp+ #1 PREEMPT(lazy) 
+[  333.067970] Tainted: [W]=WARN, [E]=UNSIGNED_MODULE
+[  333.067972] Hardware name: CHUWI Innovation And Technology(ShenZhen)co.,Ltd Hi10 X1/Default string, BIOS SA10C.N1195.24071902.014 09/20/2024
+[  333.067977] Workqueue: async async_run_entry_fn
+[  333.068012] RIP: 0010:get_pin_assignment+0x1b8/0x220 [i915]
+[  333.068393] Code: 85 ff 74 04 48 8b 7f 08 4c 8b 6f 50 4d 85 ed 74 23 e8 fc 0c b4 c4 48 89 c6 48 8d 3d b2 9c 29 00 48 c7 c1 90 b4 b5 c1 4c 89 ea <67> 48 0f b9 3a e9 2f ff ff ff 4c 8b 2f eb d8 48 8b 7d 00 48 85 ff
+[  333.068398] RSP: 0000:ffffd317c04e7c48 EFLAGS: 00010282
+[  333.068404] RAX: ffffffffc1b7a6a9 RBX: 00000000ffffffff RCX: ffffffffc1b5b490
+[  333.068409] RDX: ffff8dafc20a8460 RSI: ffffffffc1b7a6a9 RDI: ffffffffc1a05730
+[  333.068412] RBP: ffff8dafc5ce0000 R08: 0000000000000000 R09: 0000000000000000
+[  333.068415] R10: 0000000000000008 R11: 0000000000000001 R12: ffff8dafc4c11200
+[  333.068418] R13: ffff8dafc20a8460 R14: 000000000000000f R15: 000000000000000f
+[  333.068422] FS:  0000000000000000(0000) GS:ffff8db1af8a3000(0000) knlGS:0000000000000000
+[  333.068426] CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+[  333.068430] CR2: 0000000000000000 CR3: 0000000032622001 CR4: 0000000000f72ef0
+[  333.068434] PKRU: 55555554
+[  333.068437] Call Trace:
+[  333.068444]  <TASK>
+[  333.068451]  read_pin_configuration+0x13/0x210 [i915]
+[  333.068801]  adlp_tc_phy_connect+0x15a/0x1e0 [i915]
+[  333.069104]  intel_tc_port_reset_mode+0x23f/0x380 [i915]
+[  333.069406]  intel_tc_port_init_mode+0x131/0x290 [i915]
+[  333.069706]  drm_mode_config_reset+0x18f/0x270 [drm]
+[  333.069831]  i915_drm_resume+0x148/0x160 [i915]
+[  333.070007]  ? __pfx_pci_pm_resume+0x10/0x10
+[  333.070014]  dpm_run_callback+0x4d/0x140
+[  333.070023]  device_resume+0xdb/0x1f0
+[  333.070028]  async_resume+0x1d/0x30
+[  333.070033]  async_run_entry_fn+0x34/0x150
+[  333.070040]  process_one_work+0x1cb/0x3a0
+[  333.070046]  worker_thread+0x1af/0x320
+[  333.070050]  ? __pfx_worker_thread+0x10/0x10
+[  333.070054]  kthread+0xe9/0x120
+[  333.070060]  ? __pfx_kthread+0x10/0x10
+[  333.070065]  ret_from_fork+0x2bc/0x350
+[  333.070072]  ? __pfx_kthread+0x10/0x10
+[  333.070077]  ret_from_fork_asm+0x1a/0x30
+[  333.070088]  </TASK>
+[  333.070090] ---[ end trace 0000000000000000 ]---
+[  333.070098] ------------[ cut here ]------------
+[  333.070099] Missing case (pin_assignment == 15)
+[  333.070102] WARNING: drivers/gpu/drm/i915/display/intel_tc.c:332 at get_pin_assignment+0x158/0x220 [i915], CPU#1: kworker/u16:10/5673
+[  333.070379] Modules linked in: gc5035(E) gc8034(E) snd_seq_dummy(E) snd_hrtimer(E) snd_seq(E) snd_seq_device(E) xe(E) snd_hda_codec_intelhdmi(E) snd_hda_codec_hdmi(E) drm_gpuvm(E) drm_gpusvm_helper(E) gpu_sched(E) drm_ttm_helper(E) drm_exec(E) drm_suballoc_helper(E) snd_hda_codec_alc269(E) snd_hda_codec_realtek_lib(E) snd_hda_scodec_component(E) snd_hda_codec_generic(E) nft_chain_nat(E) nf_nat(E) nf_conntrack(E) nf_defrag_ipv6(E) nf_defrag_ipv4(E) ip6t_REJECT(E) nf_reject_ipv6(E) ipt_REJECT(E) nf_reject_ipv4(E) xt_multiport(E) xt_cgroup(E) xt_mark(E) xt_owner(E) xt_tcpudp(E) nft_compat(E) nf_tables(E) uhid(E) rfcomm(E) algif_hash(E) algif_skcipher(E) af_alg(E) snd_hda_intel(E) bnep(E) snd_sof_pci_intel_tgl(E) snd_sof_pci_intel_cnl(E) snd_sof_intel_hda_generic(E) soundwire_intel(E) soundwire_generic_allocation(E) snd_sof_intel_hda_sdw_bpt(E) snd_sof_intel_hda_common(E) snd_soc_hdac_hda(E) snd_sof_intel_hda_mlink(E) snd_sof_intel_hda(E) soundwire_cadence(E) snd_sof_pci(E) snd_sof_xtensa_dsp(E) snd_soc_sdw_utils(E)
+[  333.070447]  snd_sof(E) iwlmvm(E) snd_sof_utils(E) snd_soc_acpi_intel_match(E) snd_soc_acpi_intel_sdca_quirks(E) snd_soc_acpi(E) crc8(E) intel_rapl_msr(E) soundwire_bus(E) x86_pkg_temp_thermal(E) snd_soc_sdca(E) binfmt_misc(E) intel_powerclamp(E) mac80211(E) coretemp(E) snd_soc_avs(E) kvm_intel(E) snd_soc_hda_codec(E) snd_hda_ext_core(E) i915(E) snd_hda_codec(E) libarc4(E) kvm(E) dw9714(E) snd_hda_core(E) snd_intel_dspcfg(E) snd_intel_sdw_acpi(E) snd_hwdep(E) intel_ipu6_isys(E) iwlwifi(E) snd_soc_core(E) irqbypass(E) btusb(E) videobuf2_dma_sg(E) btmtk(E) aesni_intel(E) videobuf2_memops(E) gf128mul(E) btrtl(E) drm_panel(E) videobuf2_v4l2(E) snd_compress(E) btbcm(E) btintel(E) drm_buddy(E) rapl(E) snd_pcm_dmaengine(E) videobuf2_common(E) ttm(E) intel_cstate(E) mei_hdcp(E) mei_pxp(E) cfg80211(E) snd_pcm(E) bluetooth(E) drm_display_helper(E) intel_uncore(E) snd_timer(E) mei_me(E) cec(E) snd(E) v4l2_cci(E) processor_thermal_device_pci(E) v4l2_fwnode(E) processor_thermal_device(E) pcspkr(E) v4l2_async(E) ecdh_generic(E)
+[  333.070525]  wmi_bmof(E) soundcore(E) da280(E) mei(E) intel_skl_int3472_tps68470(E) rfkill(E) rc_core(E) industrialio(E) videodev(E) processor_thermal_wt_hint(E) intel_pmc_core(E) platform_temperature_control(E) drm_client_lib(E) processor_thermal_soc_slider(E) processor_thermal_rfim(E) pmt_telemetry(E) processor_thermal_rapl(E) soc_button_array(E) pmt_discovery(E) drm_kms_helper(E) intel_rapl_common(E) pmt_class(E) processor_thermal_wt_req(E) intel_pmc_ssram_telemetry(E) processor_thermal_power_floor(E) mc(E) intel_pmc_pwrm_telemetry(E) processor_thermal_mbox(E) intel_hid(E) int3400_thermal(E) int340x_thermal_zone(E) acpi_thermal_rel(E) sparse_keymap(E) intel_skl_int3472_discrete(E) intel_skl_int3472_common(E) intel_ipu6(E) acpi_tad(E) acpi_pad(E) i2c_algo_bit(E) ipu_bridge(E) igen6_edac(E) joydev(E) intel_vsec(E) ac(E) button(E) evdev(E) sg(E) parport_pc(E) ppdev(E) lp(E) drm(E) parport(E) efi_pstore(E) configfs(E) efivarfs(E) ip_tables(E) x_tables(E) autofs4(E) ext4(E) crc16(E) mbcache(E) jbd2(E) hid_multitouch(E)
+[  333.070597]  hid_generic(E) usbhid(E) hid(E) sd_mod(E) spi_pxa2xx_platform(E) dw_dmac(E) ahci(E) xhci_pci(E) dw_dmac_core(E) spi_pxa2xx_core(E) libahci(E) xhci_hcd(E) libata(E) iTCO_wdt(E) intel_pmc_bxt(E) watchdog(E) usbcore(E) scsi_mod(E) serio_raw(E) video(E) intel_ish_ipc(E) i2c_i801(E) intel_lpss_pci(E) i2c_smbus(E) intel_ishtp(E) intel_lpss(E) idma64(E) scsi_common(E) usb_common(E) wmi(E) battery(E) pinctrl_alderlake(E) [last unloaded: gc5035(E)]
+[  333.070637] CPU: 1 UID: 0 PID: 5673 Comm: kworker/u16:10 Tainted: G        W   E       7.4.0-rc1-intelcam-debug-sosp+ #1 PREEMPT(lazy) 
+[  333.070644] Tainted: [W]=WARN, [E]=UNSIGNED_MODULE
+[  333.070646] Hardware name: CHUWI Innovation And Technology(ShenZhen)co.,Ltd Hi10 X1/Default string, BIOS SA10C.N1195.24071902.014 09/20/2024
+[  333.070649] Workqueue: async async_run_entry_fn
+[  333.070655] RIP: 0010:get_pin_assignment+0x161/0x220 [i915]
+[  333.070904] Code: 00 15 16 00 41 be 00 00 00 1e 41 bf 00 00 00 1e e9 3d ff ff ff 83 fb 06 74 c3 48 8d 3d f8 9c 29 00 48 c7 c6 6f 3b b8 c1 89 da <67> 48 0f b9 3a 89 d8 5b 5d 41 5c 41 5d 41 5e 41 5f c3 cc cc cc cc
+[  333.070907] RSP: 0000:ffffd317c04e7c48 EFLAGS: 00010206
+[  333.070910] RAX: 0000000000000001 RBX: 000000000000000f RCX: 0000000000000000
+[  333.070912] RDX: 000000000000000f RSI: ffffffffc1b83b6f RDI: ffffffffc1a05720
+[  333.070914] RBP: ffff8dafc5ce0000 R08: 0000000000000000 R09: 0000000000000000
+[  333.070916] R10: 0000000000000008 R11: 0000000000000001 R12: ffff8dafc4c11200
+[  333.070918] R13: ffff8dafc20a8460 R14: 000000000000000f R15: 000000000000000f
+[  333.070920] FS:  0000000000000000(0000) GS:ffff8db1af8a3000(0000) knlGS:0000000000000000
+[  333.070923] CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+[  333.070925] CR2: 0000000000000000 CR3: 0000000032622001 CR4: 0000000000f72ef0
+[  333.070928] PKRU: 55555554
+[  333.070930] Call Trace:
+[  333.070932]  <TASK>
+[  333.070934]  read_pin_configuration+0x13/0x210 [i915]
+[  333.071175]  adlp_tc_phy_connect+0x15a/0x1e0 [i915]
+[  333.071415]  intel_tc_port_reset_mode+0x23f/0x380 [i915]
+[  333.071656]  intel_tc_port_init_mode+0x131/0x290 [i915]
+[  333.071888]  drm_mode_config_reset+0x18f/0x270 [drm]
+[  333.071972]  i915_drm_resume+0x148/0x160 [i915]
+[  333.072126]  ? __pfx_pci_pm_resume+0x10/0x10
+[  333.072130]  dpm_run_callback+0x4d/0x140
+[  333.072135]  device_resume+0xdb/0x1f0
+[  333.072139]  async_resume+0x1d/0x30
+[  333.072143]  async_run_entry_fn+0x34/0x150
+[  333.072148]  process_one_work+0x1cb/0x3a0
+[  333.072152]  worker_thread+0x1af/0x320
+[  333.072155]  ? __pfx_worker_thread+0x10/0x10
+[  333.072158]  kthread+0xe9/0x120
+[  333.072162]  ? __pfx_kthread+0x10/0x10
+[  333.072167]  ret_from_fork+0x2bc/0x350
+[  333.072171]  ? __pfx_kthread+0x10/0x10
+[  333.072175]  ret_from_fork_asm+0x1a/0x30
+[  333.072183]  </TASK>
+[  333.072184] ---[ end trace 0000000000000000 ]---
+[  333.072685] i915 0000:00:02.0: [drm] GT0: GuC firmware i915/tgl_guc_70.bin version 70.49.4
+[  333.072692] i915 0000:00:02.0: [drm] GT0: HuC firmware i915/tgl_huc.bin version 7.9.3
+[  333.078158] i915 0000:00:02.0: [drm] GT0: HuC: authenticated for all workloads
+[  333.079207] i915 0000:00:02.0: [drm] GT0: GUC: submission enabled
+[  333.079213] i915 0000:00:02.0: [drm] GT0: GUC: SLPC enabled
+[  333.079595] i915 0000:00:02.0: [drm] GT0: GUC: RC enabled
+[  333.079963] i915 0000:00:02.0: vgaarb: VGA decodes changed: olddecodes=io,decodes=io:owns=io+mem
+[  333.196171] mei_hdcp 0000:00:16.0-b638ab7e-94e2-4ea2-a552-d1c54b627f04: bound 0000:00:02.0 (ops i915_hdcp_ops [i915])
+[  333.196486] OOM killer enabled.
+[  333.196493] Restarting tasks: Starting
+[  333.197860] mei_pxp 0000:00:16.0-fbf6fcf1-96cf-4e2e-a6a6-1bab8cbe36b1: bound 0000:00:02.0 (ops i915_pxp_tee_component_ops [i915])
+[  333.203244] Restarting tasks: Done
+[  333.203275] efivarfs: resyncing variable state
+[  333.223826] ------------[ cut here ]------------
+[  333.223841] i915 0000:00:02.0: [drm] drm_WARN_ON(tc->mode == TC_PORT_LEGACY)
+[  333.223846] WARNING: drivers/gpu/drm/i915/display/intel_tc.c:933 at adlp_tc_phy_connect+0x110/0x1e0 [i915], CPU#1: kworker/1:3/240
+[  333.224339] Modules linked in: gc5035(E) gc8034(E) snd_seq_dummy(E) snd_hrtimer(E) snd_seq(E) snd_seq_device(E) xe(E) snd_hda_codec_intelhdmi(E) snd_hda_codec_hdmi(E) drm_gpuvm(E) drm_gpusvm_helper(E) gpu_sched(E) drm_ttm_helper(E) drm_exec(E) drm_suballoc_helper(E) snd_hda_codec_alc269(E) snd_hda_codec_realtek_lib(E) snd_hda_scodec_component(E) snd_hda_codec_generic(E) nft_chain_nat(E) nf_nat(E) nf_conntrack(E) nf_defrag_ipv6(E) nf_defrag_ipv4(E) ip6t_REJECT(E) nf_reject_ipv6(E) ipt_REJECT(E) nf_reject_ipv4(E) xt_multiport(E) xt_cgroup(E) xt_mark(E) xt_owner(E) xt_tcpudp(E) nft_compat(E) nf_tables(E) uhid(E) rfcomm(E) algif_hash(E) algif_skcipher(E) af_alg(E) snd_hda_intel(E) bnep(E) snd_sof_pci_intel_tgl(E) snd_sof_pci_intel_cnl(E) snd_sof_intel_hda_generic(E) soundwire_intel(E) soundwire_generic_allocation(E) snd_sof_intel_hda_sdw_bpt(E) snd_sof_intel_hda_common(E) snd_soc_hdac_hda(E) snd_sof_intel_hda_mlink(E) snd_sof_intel_hda(E) soundwire_cadence(E) snd_sof_pci(E) snd_sof_xtensa_dsp(E) snd_soc_sdw_utils(E)
+[  333.224441]  snd_sof(E) iwlmvm(E) snd_sof_utils(E) snd_soc_acpi_intel_match(E) snd_soc_acpi_intel_sdca_quirks(E) snd_soc_acpi(E) crc8(E) intel_rapl_msr(E) soundwire_bus(E) x86_pkg_temp_thermal(E) snd_soc_sdca(E) binfmt_misc(E) intel_powerclamp(E) mac80211(E) coretemp(E) snd_soc_avs(E) kvm_intel(E) snd_soc_hda_codec(E) snd_hda_ext_core(E) i915(E) snd_hda_codec(E) libarc4(E) kvm(E) dw9714(E) snd_hda_core(E) snd_intel_dspcfg(E) snd_intel_sdw_acpi(E) snd_hwdep(E) intel_ipu6_isys(E) iwlwifi(E) snd_soc_core(E) irqbypass(E) btusb(E) videobuf2_dma_sg(E) btmtk(E) aesni_intel(E) videobuf2_memops(E) gf128mul(E) btrtl(E) drm_panel(E) videobuf2_v4l2(E) snd_compress(E) btbcm(E) btintel(E) drm_buddy(E) rapl(E) snd_pcm_dmaengine(E) videobuf2_common(E) ttm(E) intel_cstate(E) mei_hdcp(E) mei_pxp(E) cfg80211(E) snd_pcm(E) bluetooth(E) drm_display_helper(E) intel_uncore(E) snd_timer(E) mei_me(E) cec(E) snd(E) v4l2_cci(E) processor_thermal_device_pci(E) v4l2_fwnode(E) processor_thermal_device(E) pcspkr(E) v4l2_async(E) ecdh_generic(E)
+[  333.224551]  wmi_bmof(E) soundcore(E) da280(E) mei(E) intel_skl_int3472_tps68470(E) rfkill(E) rc_core(E) industrialio(E) videodev(E) processor_thermal_wt_hint(E) intel_pmc_core(E) platform_temperature_control(E) drm_client_lib(E) processor_thermal_soc_slider(E) processor_thermal_rfim(E) pmt_telemetry(E) processor_thermal_rapl(E) soc_button_array(E) pmt_discovery(E) drm_kms_helper(E) intel_rapl_common(E) pmt_class(E) processor_thermal_wt_req(E) intel_pmc_ssram_telemetry(E) processor_thermal_power_floor(E) mc(E) intel_pmc_pwrm_telemetry(E) processor_thermal_mbox(E) intel_hid(E) int3400_thermal(E) int340x_thermal_zone(E) acpi_thermal_rel(E) sparse_keymap(E) intel_skl_int3472_discrete(E) intel_skl_int3472_common(E) intel_ipu6(E) acpi_tad(E) acpi_pad(E) i2c_algo_bit(E) ipu_bridge(E) igen6_edac(E) joydev(E) intel_vsec(E) ac(E) button(E) evdev(E) sg(E) parport_pc(E) ppdev(E) lp(E) drm(E) parport(E) efi_pstore(E) configfs(E) efivarfs(E) ip_tables(E) x_tables(E) autofs4(E) ext4(E) crc16(E) mbcache(E) jbd2(E) hid_multitouch(E)
+[  333.224653]  hid_generic(E) usbhid(E) hid(E) sd_mod(E) spi_pxa2xx_platform(E) dw_dmac(E) ahci(E) xhci_pci(E) dw_dmac_core(E) spi_pxa2xx_core(E) libahci(E) xhci_hcd(E) libata(E) iTCO_wdt(E) intel_pmc_bxt(E) watchdog(E) usbcore(E) scsi_mod(E) serio_raw(E) video(E) intel_ish_ipc(E) i2c_i801(E) intel_lpss_pci(E) i2c_smbus(E) intel_ishtp(E) intel_lpss(E) idma64(E) scsi_common(E) usb_common(E) wmi(E) battery(E) pinctrl_alderlake(E) [last unloaded: gc5035(E)]
+[  333.224715] CPU: 1 UID: 0 PID: 240 Comm: kworker/1:3 Tainted: G        W   E       7.4.0-rc1-intelcam-debug-sosp+ #1 PREEMPT(lazy) 
+[  333.224726] Tainted: [W]=WARN, [E]=UNSIGNED_MODULE
+[  333.224730] Hardware name: CHUWI Innovation And Technology(ShenZhen)co.,Ltd Hi10 X1/Default string, BIOS SA10C.N1195.24071902.014 09/20/2024
+[  333.224736] Workqueue: display_unordered i915_hpd_poll_init_work [i915]
+[  333.225120] RIP: 0010:adlp_tc_phy_connect+0x11a/0x1e0 [i915]
+[  333.225449] Code: 48 8b 7f 08 4c 8b 77 50 4d 85 f6 0f 84 d7 00 00 00 e8 ba 04 b4 c4 48 89 c6 48 8d 3d e0 94 29 00 48 c7 c1 38 b4 b5 c1 4c 89 f2 <67> 48 0f b9 3a 48 8b 03 4c 8b 30 4d 85 f6 74 0b 4c 89 f7 e8 9e 02
+[  333.225456] RSP: 0018:ffffd317c145fc30 EFLAGS: 00010282
+[  333.225462] RAX: ffffffffc1b7a6a9 RBX: ffff8dafc4c11200 RCX: ffffffffc1b5b438
+[  333.225467] RDX: ffff8dafc20a8460 RSI: ffffffffc1b7a6a9 RDI: ffffffffc1a057a0
+[  333.225470] RBP: ffff8dafc5ce0000 R08: 0000000000000000 R09: ffff8dafc5ce0000
+[  333.225473] R10: 000000000000000a R11: 0000000000000001 R12: 0000000000000019
+[  333.225477] R13: 0000000000000001 R14: ffff8dafc20a8460 R15: 0000000000000001
+[  333.225482] FS:  0000000000000000(0000) GS:ffff8db1af8a3000(0000) knlGS:0000000000000000
+[  333.225487] CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+[  333.225491] CR2: 00007ffd2e6e3c2c CR3: 0000000106c29005 CR4: 0000000000f72ef0
+[  333.225496] PKRU: 55555554
+[  333.225499] Call Trace:
+[  333.225507]  <TASK>
+[  333.225515]  intel_tc_port_reset_mode+0x23f/0x380 [i915]
+[  333.225842]  __intel_tc_port_lock+0xda/0x150 [i915]
+[  333.226142]  intel_digital_port_connected+0x32/0xa0 [i915]
+[  333.226421]  intel_dp_detect+0x112/0x950 [i915]
+[  333.226688]  drm_helper_probe_detect_ctx+0x72/0xe0 [drm_kms_helper]
+[  333.226727]  intel_hotplug_detect_connector+0x43/0x120 [i915]
+[  333.227053]  i915_hpd_poll_init_work+0x1eb/0x2b0 [i915]
+[  333.227368]  process_one_work+0x1cb/0x3a0
+[  333.227379]  worker_thread+0x1af/0x320
+[  333.227384]  ? __pfx_worker_thread+0x10/0x10
+[  333.227390]  kthread+0xe9/0x120
+[  333.227396]  ? __pfx_kthread+0x10/0x10
+[  333.227402]  ret_from_fork+0x2bc/0x350
+[  333.227411]  ? __pfx_kthread+0x10/0x10
+[  333.227416]  ret_from_fork_asm+0x1a/0x30
+[  333.227429]  </TASK>
+[  333.227433] ---[ end trace 0000000000000000 ]---
+[  333.256279] efivarfs: finished resyncing variable state
+[  333.256304] random: crng reseeded on system resumption
+[  333.288239] PM: suspend exit
+[  333.730958] ------------[ cut here ]------------
+[  333.730982] i915 0000:00:02.0: [drm] drm_WARN_ON(val == 0xffffffff)
+[  333.730988] WARNING: drivers/gpu/drm/i915/display/intel_tc.c:315 at get_pin_assignment+0x1ae/0x220 [i915], CPU#1: kworker/1:3/240
+[  333.731547] Modules linked in: gc5035(E) gc8034(E) snd_seq_dummy(E) snd_hrtimer(E) snd_seq(E) snd_seq_device(E) xe(E) snd_hda_codec_intelhdmi(E) snd_hda_codec_hdmi(E) drm_gpuvm(E) drm_gpusvm_helper(E) gpu_sched(E) drm_ttm_helper(E) drm_exec(E) drm_suballoc_helper(E) snd_hda_codec_alc269(E) snd_hda_codec_realtek_lib(E) snd_hda_scodec_component(E) snd_hda_codec_generic(E) nft_chain_nat(E) nf_nat(E) nf_conntrack(E) nf_defrag_ipv6(E) nf_defrag_ipv4(E) ip6t_REJECT(E) nf_reject_ipv6(E) ipt_REJECT(E) nf_reject_ipv4(E) xt_multiport(E) xt_cgroup(E) xt_mark(E) xt_owner(E) xt_tcpudp(E) nft_compat(E) nf_tables(E) uhid(E) rfcomm(E) algif_hash(E) algif_skcipher(E) af_alg(E) snd_hda_intel(E) bnep(E) snd_sof_pci_intel_tgl(E) snd_sof_pci_intel_cnl(E) snd_sof_intel_hda_generic(E) soundwire_intel(E) soundwire_generic_allocation(E) snd_sof_intel_hda_sdw_bpt(E) snd_sof_intel_hda_common(E) snd_soc_hdac_hda(E) snd_sof_intel_hda_mlink(E) snd_sof_intel_hda(E) soundwire_cadence(E) snd_sof_pci(E) snd_sof_xtensa_dsp(E) snd_soc_sdw_utils(E)
+[  333.731680]  snd_sof(E) iwlmvm(E) snd_sof_utils(E) snd_soc_acpi_intel_match(E) snd_soc_acpi_intel_sdca_quirks(E) snd_soc_acpi(E) crc8(E) intel_rapl_msr(E) soundwire_bus(E) x86_pkg_temp_thermal(E) snd_soc_sdca(E) binfmt_misc(E) intel_powerclamp(E) mac80211(E) coretemp(E) snd_soc_avs(E) kvm_intel(E) snd_soc_hda_codec(E) snd_hda_ext_core(E) i915(E) snd_hda_codec(E) libarc4(E) kvm(E) dw9714(E) snd_hda_core(E) snd_intel_dspcfg(E) snd_intel_sdw_acpi(E) snd_hwdep(E) intel_ipu6_isys(E) iwlwifi(E) snd_soc_core(E) irqbypass(E) btusb(E) videobuf2_dma_sg(E) btmtk(E) aesni_intel(E) videobuf2_memops(E) gf128mul(E) btrtl(E) drm_panel(E) videobuf2_v4l2(E) snd_compress(E) btbcm(E) btintel(E) drm_buddy(E) rapl(E) snd_pcm_dmaengine(E) videobuf2_common(E) ttm(E) intel_cstate(E) mei_hdcp(E) mei_pxp(E) cfg80211(E) snd_pcm(E) bluetooth(E) drm_display_helper(E) intel_uncore(E) snd_timer(E) mei_me(E) cec(E) snd(E) v4l2_cci(E) processor_thermal_device_pci(E) v4l2_fwnode(E) processor_thermal_device(E) pcspkr(E) v4l2_async(E) ecdh_generic(E)
+[  333.731835]  wmi_bmof(E) soundcore(E) da280(E) mei(E) intel_skl_int3472_tps68470(E) rfkill(E) rc_core(E) industrialio(E) videodev(E) processor_thermal_wt_hint(E) intel_pmc_core(E) platform_temperature_control(E) drm_client_lib(E) processor_thermal_soc_slider(E) processor_thermal_rfim(E) pmt_telemetry(E) processor_thermal_rapl(E) soc_button_array(E) pmt_discovery(E) drm_kms_helper(E) intel_rapl_common(E) pmt_class(E) processor_thermal_wt_req(E) intel_pmc_ssram_telemetry(E) processor_thermal_power_floor(E) mc(E) intel_pmc_pwrm_telemetry(E) processor_thermal_mbox(E) intel_hid(E) int3400_thermal(E) int340x_thermal_zone(E) acpi_thermal_rel(E) sparse_keymap(E) intel_skl_int3472_discrete(E) intel_skl_int3472_common(E) intel_ipu6(E) acpi_tad(E) acpi_pad(E) i2c_algo_bit(E) ipu_bridge(E) igen6_edac(E) joydev(E) intel_vsec(E) ac(E) button(E) evdev(E) sg(E) parport_pc(E) ppdev(E) lp(E) drm(E) parport(E) efi_pstore(E) configfs(E) efivarfs(E) ip_tables(E) x_tables(E) autofs4(E) ext4(E) crc16(E) mbcache(E) jbd2(E) hid_multitouch(E)
+[  333.732009]  hid_generic(E) usbhid(E) hid(E) sd_mod(E) spi_pxa2xx_platform(E) dw_dmac(E) ahci(E) xhci_pci(E) dw_dmac_core(E) spi_pxa2xx_core(E) libahci(E) xhci_hcd(E) libata(E) iTCO_wdt(E) intel_pmc_bxt(E) watchdog(E) usbcore(E) scsi_mod(E) serio_raw(E) video(E) intel_ish_ipc(E) i2c_i801(E) intel_lpss_pci(E) i2c_smbus(E) intel_ishtp(E) intel_lpss(E) idma64(E) scsi_common(E) usb_common(E) wmi(E) battery(E) pinctrl_alderlake(E) [last unloaded: gc5035(E)]
+[  333.732098] CPU: 1 UID: 0 PID: 240 Comm: kworker/1:3 Tainted: G        W   E       7.4.0-rc1-intelcam-debug-sosp+ #1 PREEMPT(lazy) 
+[  333.732114] Tainted: [W]=WARN, [E]=UNSIGNED_MODULE
+[  333.732119] Hardware name: CHUWI Innovation And Technology(ShenZhen)co.,Ltd Hi10 X1/Default string, BIOS SA10C.N1195.24071902.014 09/20/2024
+[  333.732128] Workqueue: display_unordered i915_hpd_poll_init_work [i915]
+[  333.732683] RIP: 0010:get_pin_assignment+0x1b8/0x220 [i915]
+[  333.733158] Code: 85 ff 74 04 48 8b 7f 08 4c 8b 6f 50 4d 85 ed 74 23 e8 fc 0c b4 c4 48 89 c6 48 8d 3d b2 9c 29 00 48 c7 c1 90 b4 b5 c1 4c 89 ea <67> 48 0f b9 3a e9 2f ff ff ff 4c 8b 2f eb d8 48 8b 7d 00 48 85 ff
+[  333.733166] RSP: 0018:ffffd317c145fbd0 EFLAGS: 00010282
+[  333.733177] RAX: ffffffffc1b7a6a9 RBX: 00000000ffffffff RCX: ffffffffc1b5b490
+[  333.733183] RDX: ffff8dafc20a8460 RSI: ffffffffc1b7a6a9 RDI: ffffffffc1a05730
+[  333.733189] RBP: ffff8dafc5ce0000 R08: 0000000000000000 R09: 0000000000000000
+[  333.733194] R10: 0000000000000008 R11: 0000000000000001 R12: ffff8dafc4c11200
+[  333.733199] R13: ffff8dafc20a8460 R14: 000000000000000f R15: 000000000000000f
+[  333.733205] FS:  0000000000000000(0000) GS:ffff8db1af8a3000(0000) knlGS:0000000000000000
+[  333.733212] CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+[  333.733218] CR2: 00007fd490d70c40 CR3: 0000000032622001 CR4: 0000000000f72ef0
+[  333.733225] PKRU: 55555554
+[  333.733230] Call Trace:
+[  333.733240]  <TASK>
+[  333.733251]  read_pin_configuration+0x13/0x210 [i915]
+[  333.733687]  adlp_tc_phy_connect+0x15a/0x1e0 [i915]
+[  333.734112]  intel_tc_port_reset_mode+0x23f/0x380 [i915]
+[  333.734532]  __intel_tc_port_lock+0xda/0x150 [i915]
+[  333.734942]  intel_digital_port_connected+0x32/0xa0 [i915]
+[  333.735377]  intel_dp_detect+0x112/0x950 [i915]
+[  333.735788]  drm_helper_probe_detect_ctx+0x72/0xe0 [drm_kms_helper]
+[  333.735838]  intel_hotplug_detect_connector+0x43/0x120 [i915]
+[  333.736387]  i915_hpd_poll_init_work+0x1eb/0x2b0 [i915]
+[  333.736795]  process_one_work+0x1cb/0x3a0
+[  333.736800]  worker_thread+0x1af/0x320
+[  333.736802]  ? __pfx_worker_thread+0x10/0x10
+[  333.736804]  kthread+0xe9/0x120
+[  333.736806]  ? __pfx_kthread+0x10/0x10
+[  333.736809]  ret_from_fork+0x2bc/0x350
+[  333.736812]  ? __pfx_kthread+0x10/0x10
+[  333.736814]  ret_from_fork_asm+0x1a/0x30
+[  333.736819]  </TASK>
+[  333.736820] ---[ end trace 0000000000000000 ]---
+[  333.736826] ------------[ cut here ]------------
+[  333.736827] Missing case (pin_assignment == 15)
+[  333.736828] WARNING: drivers/gpu/drm/i915/display/intel_tc.c:332 at get_pin_assignment+0x158/0x220 [i915], CPU#1: kworker/1:3/240
+[  333.736940] Modules linked in: gc5035(E) gc8034(E) snd_seq_dummy(E) snd_hrtimer(E) snd_seq(E) snd_seq_device(E) xe(E) snd_hda_codec_intelhdmi(E) snd_hda_codec_hdmi(E) drm_gpuvm(E) drm_gpusvm_helper(E) gpu_sched(E) drm_ttm_helper(E) drm_exec(E) drm_suballoc_helper(E) snd_hda_codec_alc269(E) snd_hda_codec_realtek_lib(E) snd_hda_scodec_component(E) snd_hda_codec_generic(E) nft_chain_nat(E) nf_nat(E) nf_conntrack(E) nf_defrag_ipv6(E) nf_defrag_ipv4(E) ip6t_REJECT(E) nf_reject_ipv6(E) ipt_REJECT(E) nf_reject_ipv4(E) xt_multiport(E) xt_cgroup(E) xt_mark(E) xt_owner(E) xt_tcpudp(E) nft_compat(E) nf_tables(E) uhid(E) rfcomm(E) algif_hash(E) algif_skcipher(E) af_alg(E) snd_hda_intel(E) bnep(E) snd_sof_pci_intel_tgl(E) snd_sof_pci_intel_cnl(E) snd_sof_intel_hda_generic(E) soundwire_intel(E) soundwire_generic_allocation(E) snd_sof_intel_hda_sdw_bpt(E) snd_sof_intel_hda_common(E) snd_soc_hdac_hda(E) snd_sof_intel_hda_mlink(E) snd_sof_intel_hda(E) soundwire_cadence(E) snd_sof_pci(E) snd_sof_xtensa_dsp(E) snd_soc_sdw_utils(E)
+[  333.736975]  snd_sof(E) iwlmvm(E) snd_sof_utils(E) snd_soc_acpi_intel_match(E) snd_soc_acpi_intel_sdca_quirks(E) snd_soc_acpi(E) crc8(E) intel_rapl_msr(E) soundwire_bus(E) x86_pkg_temp_thermal(E) snd_soc_sdca(E) binfmt_misc(E) intel_powerclamp(E) mac80211(E) coretemp(E) snd_soc_avs(E) kvm_intel(E) snd_soc_hda_codec(E) snd_hda_ext_core(E) i915(E) snd_hda_codec(E) libarc4(E) kvm(E) dw9714(E) snd_hda_core(E) snd_intel_dspcfg(E) snd_intel_sdw_acpi(E) snd_hwdep(E) intel_ipu6_isys(E) iwlwifi(E) snd_soc_core(E) irqbypass(E) btusb(E) videobuf2_dma_sg(E) btmtk(E) aesni_intel(E) videobuf2_memops(E) gf128mul(E) btrtl(E) drm_panel(E) videobuf2_v4l2(E) snd_compress(E) btbcm(E) btintel(E) drm_buddy(E) rapl(E) snd_pcm_dmaengine(E) videobuf2_common(E) ttm(E) intel_cstate(E) mei_hdcp(E) mei_pxp(E) cfg80211(E) snd_pcm(E) bluetooth(E) drm_display_helper(E) intel_uncore(E) snd_timer(E) mei_me(E) cec(E) snd(E) v4l2_cci(E) processor_thermal_device_pci(E) v4l2_fwnode(E) processor_thermal_device(E) pcspkr(E) v4l2_async(E) ecdh_generic(E)
+[  333.737019]  wmi_bmof(E) soundcore(E) da280(E) mei(E) intel_skl_int3472_tps68470(E) rfkill(E) rc_core(E) industrialio(E) videodev(E) processor_thermal_wt_hint(E) intel_pmc_core(E) platform_temperature_control(E) drm_client_lib(E) processor_thermal_soc_slider(E) processor_thermal_rfim(E) pmt_telemetry(E) processor_thermal_rapl(E) soc_button_array(E) pmt_discovery(E) drm_kms_helper(E) intel_rapl_common(E) pmt_class(E) processor_thermal_wt_req(E) intel_pmc_ssram_telemetry(E) processor_thermal_power_floor(E) mc(E) intel_pmc_pwrm_telemetry(E) processor_thermal_mbox(E) intel_hid(E) int3400_thermal(E) int340x_thermal_zone(E) acpi_thermal_rel(E) sparse_keymap(E) intel_skl_int3472_discrete(E) intel_skl_int3472_common(E) intel_ipu6(E) acpi_tad(E) acpi_pad(E) i2c_algo_bit(E) ipu_bridge(E) igen6_edac(E) joydev(E) intel_vsec(E) ac(E) button(E) evdev(E) sg(E) parport_pc(E) ppdev(E) lp(E) drm(E) parport(E) efi_pstore(E) configfs(E) efivarfs(E) ip_tables(E) x_tables(E) autofs4(E) ext4(E) crc16(E) mbcache(E) jbd2(E) hid_multitouch(E)
+[  333.737056]  hid_generic(E) usbhid(E) hid(E) sd_mod(E) spi_pxa2xx_platform(E) dw_dmac(E) ahci(E) xhci_pci(E) dw_dmac_core(E) spi_pxa2xx_core(E) libahci(E) xhci_hcd(E) libata(E) iTCO_wdt(E) intel_pmc_bxt(E) watchdog(E) usbcore(E) scsi_mod(E) serio_raw(E) video(E) intel_ish_ipc(E) i2c_i801(E) intel_lpss_pci(E) i2c_smbus(E) intel_ishtp(E) intel_lpss(E) idma64(E) scsi_common(E) usb_common(E) wmi(E) battery(E) pinctrl_alderlake(E) [last unloaded: gc5035(E)]
+[  333.737077] CPU: 1 UID: 0 PID: 240 Comm: kworker/1:3 Tainted: G        W   E       7.4.0-rc1-intelcam-debug-sosp+ #1 PREEMPT(lazy) 
+[  333.737080] Tainted: [W]=WARN, [E]=UNSIGNED_MODULE
+[  333.737081] Hardware name: CHUWI Innovation And Technology(ShenZhen)co.,Ltd Hi10 X1/Default string, BIOS SA10C.N1195.24071902.014 09/20/2024
+[  333.737083] Workqueue: display_unordered i915_hpd_poll_init_work [i915]
+[  333.737198] RIP: 0010:get_pin_assignment+0x161/0x220 [i915]
+[  333.737298] Code: 00 15 16 00 41 be 00 00 00 1e 41 bf 00 00 00 1e e9 3d ff ff ff 83 fb 06 74 c3 48 8d 3d f8 9c 29 00 48 c7 c6 6f 3b b8 c1 89 da <67> 48 0f b9 3a 89 d8 5b 5d 41 5c 41 5d 41 5e 41 5f c3 cc cc cc cc
+[  333.737300] RSP: 0018:ffffd317c145fbd0 EFLAGS: 00010206
+[  333.737302] RAX: 0000000000000001 RBX: 000000000000000f RCX: 0000000000000000
+[  333.737303] RDX: 000000000000000f RSI: ffffffffc1b83b6f RDI: ffffffffc1a05720
+[  333.737304] RBP: ffff8dafc5ce0000 R08: 0000000000000000 R09: 0000000000000000
+[  333.737305] R10: 0000000000000008 R11: 0000000000000001 R12: ffff8dafc4c11200
+[  333.737306] R13: ffff8dafc20a8460 R14: 000000000000000f R15: 000000000000000f
+[  333.737308] FS:  0000000000000000(0000) GS:ffff8db1af8a3000(0000) knlGS:0000000000000000
+[  333.737309] CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+[  333.737310] CR2: 00007fd490d70c40 CR3: 0000000032622001 CR4: 0000000000f72ef0
+[  333.737312] PKRU: 55555554
+[  333.737313] Call Trace:
+[  333.737315]  <TASK>
+[  333.737316]  read_pin_configuration+0x13/0x210 [i915]
+[  333.737413]  adlp_tc_phy_connect+0x15a/0x1e0 [i915]
+[  333.737508]  intel_tc_port_reset_mode+0x23f/0x380 [i915]
+[  333.737611]  __intel_tc_port_lock+0xda/0x150 [i915]
+[  333.737717]  intel_digital_port_connected+0x32/0xa0 [i915]
+[  333.737815]  intel_dp_detect+0x112/0x950 [i915]
+[  333.737899]  drm_helper_probe_detect_ctx+0x72/0xe0 [drm_kms_helper]
+[  333.737911]  intel_hotplug_detect_connector+0x43/0x120 [i915]
+[  333.738016]  i915_hpd_poll_init_work+0x1eb/0x2b0 [i915]
+[  333.738114]  process_one_work+0x1cb/0x3a0
+[  333.738117]  worker_thread+0x1af/0x320
+[  333.738118]  ? __pfx_worker_thread+0x10/0x10
+[  333.738120]  kthread+0xe9/0x120
+[  333.738122]  ? __pfx_kthread+0x10/0x10
+[  333.738123]  ret_from_fork+0x2bc/0x350
+[  333.738126]  ? __pfx_kthread+0x10/0x10
+[  333.738127]  ret_from_fork_asm+0x1a/0x30
+[  333.738131]  </TASK>
+[  333.738132] ---[ end trace 0000000000000000 ]---
+[  334.790962] wlan0: authenticate with xx:xx:xx:xx:xx:xx (local address=02:00:00:00:00:02)
+[  334.792092] wlan0: send auth to xx:xx:xx:xx:xx:xx (try 1/3)
+[  334.798518] wlan0: authenticated
+[  334.804099] wlan0: associate with xx:xx:xx:xx:xx:xx (try 1/3)
+[  334.811220] wlan0: RX AssocResp from xx:xx:xx:xx:xx:xx (capab=0x1411 status=0 aid=20)
+[  334.814876] wlan0: associated
+[  334.848553] wlan0: Limiting TX power to 20 (20 - 0) dBm as advertised by xx:xx:xx:xx:xx:xx
+[  335.383037] gc8034 i2c-GCTI8034:00: Error writing reg 0x00f2: -121
+[  335.383322] ------------[ cut here ]------------
+[  335.383326] WARNING: drivers/media/pci/intel/ipu6/ipu6-isys-queue.c:115 at ipu6_isys_buffer_list_queue+0x20f/0x250 [intel_ipu6_isys], CPU#3: v4l2-ctl/6796
+[  335.383345] Modules linked in: gc5035(E) gc8034(E) snd_seq_dummy(E) snd_hrtimer(E) snd_seq(E) snd_seq_device(E) xe(E) snd_hda_codec_intelhdmi(E) snd_hda_codec_hdmi(E) drm_gpuvm(E) drm_gpusvm_helper(E) gpu_sched(E) drm_ttm_helper(E) drm_exec(E) drm_suballoc_helper(E) snd_hda_codec_alc269(E) snd_hda_codec_realtek_lib(E) snd_hda_scodec_component(E) snd_hda_codec_generic(E) nft_chain_nat(E) nf_nat(E) nf_conntrack(E) nf_defrag_ipv6(E) nf_defrag_ipv4(E) ip6t_REJECT(E) nf_reject_ipv6(E) ipt_REJECT(E) nf_reject_ipv4(E) xt_multiport(E) xt_cgroup(E) xt_mark(E) xt_owner(E) xt_tcpudp(E) nft_compat(E) nf_tables(E) uhid(E) rfcomm(E) algif_hash(E) algif_skcipher(E) af_alg(E) snd_hda_intel(E) bnep(E) snd_sof_pci_intel_tgl(E) snd_sof_pci_intel_cnl(E) snd_sof_intel_hda_generic(E) soundwire_intel(E) soundwire_generic_allocation(E) snd_sof_intel_hda_sdw_bpt(E) snd_sof_intel_hda_common(E) snd_soc_hdac_hda(E) snd_sof_intel_hda_mlink(E) snd_sof_intel_hda(E) soundwire_cadence(E) snd_sof_pci(E) snd_sof_xtensa_dsp(E) snd_soc_sdw_utils(E)
+[  335.383392]  snd_sof(E) iwlmvm(E) snd_sof_utils(E) snd_soc_acpi_intel_match(E) snd_soc_acpi_intel_sdca_quirks(E) snd_soc_acpi(E) crc8(E) intel_rapl_msr(E) soundwire_bus(E) x86_pkg_temp_thermal(E) snd_soc_sdca(E) binfmt_misc(E) intel_powerclamp(E) mac80211(E) coretemp(E) snd_soc_avs(E) kvm_intel(E) snd_soc_hda_codec(E) snd_hda_ext_core(E) i915(E) snd_hda_codec(E) libarc4(E) kvm(E) dw9714(E) snd_hda_core(E) snd_intel_dspcfg(E) snd_intel_sdw_acpi(E) snd_hwdep(E) intel_ipu6_isys(E) iwlwifi(E) snd_soc_core(E) irqbypass(E) btusb(E) videobuf2_dma_sg(E) btmtk(E) aesni_intel(E) videobuf2_memops(E) gf128mul(E) btrtl(E) drm_panel(E) videobuf2_v4l2(E) snd_compress(E) btbcm(E) btintel(E) drm_buddy(E) rapl(E) snd_pcm_dmaengine(E) videobuf2_common(E) ttm(E) intel_cstate(E) mei_hdcp(E) mei_pxp(E) cfg80211(E) snd_pcm(E) bluetooth(E) drm_display_helper(E) intel_uncore(E) snd_timer(E) mei_me(E) cec(E) snd(E) v4l2_cci(E) processor_thermal_device_pci(E) v4l2_fwnode(E) processor_thermal_device(E) pcspkr(E) v4l2_async(E) ecdh_generic(E)
+[  335.383449]  wmi_bmof(E) soundcore(E) da280(E) mei(E) intel_skl_int3472_tps68470(E) rfkill(E) rc_core(E) industrialio(E) videodev(E) processor_thermal_wt_hint(E) intel_pmc_core(E) platform_temperature_control(E) drm_client_lib(E) processor_thermal_soc_slider(E) processor_thermal_rfim(E) pmt_telemetry(E) processor_thermal_rapl(E) soc_button_array(E) pmt_discovery(E) drm_kms_helper(E) intel_rapl_common(E) pmt_class(E) processor_thermal_wt_req(E) intel_pmc_ssram_telemetry(E) processor_thermal_power_floor(E) mc(E) intel_pmc_pwrm_telemetry(E) processor_thermal_mbox(E) intel_hid(E) int3400_thermal(E) int340x_thermal_zone(E) acpi_thermal_rel(E) sparse_keymap(E) intel_skl_int3472_discrete(E) intel_skl_int3472_common(E) intel_ipu6(E) acpi_tad(E) acpi_pad(E) i2c_algo_bit(E) ipu_bridge(E) igen6_edac(E) joydev(E) intel_vsec(E) ac(E) button(E) evdev(E) sg(E) parport_pc(E) ppdev(E) lp(E) drm(E) parport(E) efi_pstore(E) configfs(E) efivarfs(E) ip_tables(E) x_tables(E) autofs4(E) ext4(E) crc16(E) mbcache(E) jbd2(E) hid_multitouch(E)
+[  335.383503]  hid_generic(E) usbhid(E) hid(E) sd_mod(E) spi_pxa2xx_platform(E) dw_dmac(E) ahci(E) xhci_pci(E) dw_dmac_core(E) spi_pxa2xx_core(E) libahci(E) xhci_hcd(E) libata(E) iTCO_wdt(E) intel_pmc_bxt(E) watchdog(E) usbcore(E) scsi_mod(E) serio_raw(E) video(E) intel_ish_ipc(E) i2c_i801(E) intel_lpss_pci(E) i2c_smbus(E) intel_ishtp(E) intel_lpss(E) idma64(E) scsi_common(E) usb_common(E) wmi(E) battery(E) pinctrl_alderlake(E) [last unloaded: gc5035(E)]
+[  335.383537] CPU: 3 UID: 0 PID: 6796 Comm: v4l2-ctl Tainted: G        W   E       7.4.0-rc1-intelcam-debug-sosp+ #1 PREEMPT(lazy) 
+[  335.383543] Tainted: [W]=WARN, [E]=UNSIGNED_MODULE
+[  335.383545] Hardware name: CHUWI Innovation And Technology(ShenZhen)co.,Ltd Hi10 X1/Default string, BIOS SA10C.N1195.24071902.014 09/20/2024
+[  335.383548] RIP: 0010:ipu6_isys_buffer_list_queue+0x20f/0x250 [intel_ipu6_isys]
+[  335.383558] Code: 89 16 49 89 76 08 4c 89 36 e9 93 fe ff ff 85 d2 75 36 48 83 c4 40 5b 5d 41 5c 41 5d 41 5e 41 5f c3 cc cc cc cc c3 cc cc cc cc <0f> 0b 48 89 f2 48 f7 d2 83 e2 03 74 1c 4c 8b 37 4d 8b 2e 4c 39 f7
+[  335.383562] RSP: 0018:ffffd317c6ce7898 EFLAGS: 00010246
+[  335.383565] RAX: 00000000ffffff87 RBX: ffff8dafc4234238 RCX: 0000000000000001
+[  335.383568] RDX: 0000000000000000 RSI: 0000000000000001 RDI: ffffd317c6ce79a0
+[  335.383570] RBP: ffffd317c6ce7aa0 R08: 0000000000000001 R09: 0000000000000001
+[  335.383571] R10: 0000000000000000 R11: 0000000000000003 R12: 0000000000000001
+[  335.383573] R13: ffff8dafc7334080 R14: ffff8dafecb879c0 R15: ffffd317c6ce79a0
+[  335.383575] FS:  00007fe2714a05c0(0000) GS:ffff8db1af9a3000(0000) knlGS:0000000000000000
+[  335.383578] CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+[  335.383580] CR2: 00007f4e8d3ed18c CR3: 0000000145147005 CR4: 0000000000f72ef0
+[  335.383583] PKRU: 55555554
+[  335.383585] Call Trace:
+[  335.383588]  <TASK>
+[  335.383592]  ? ipu6_isys_csi2_stream_disable+0xba/0x120 [intel_ipu6_isys]
+[  335.383603]  ipu6_isys_csi2_enable_streams+0x4e5/0xae0 [intel_ipu6_isys]
+[  335.383615]  ? v4l2_subdev_enable_streams+0x1fb/0x360 [videodev]
+[  335.383639]  v4l2_subdev_enable_streams+0x1fb/0x360 [videodev]
+[  335.383657]  ipu6_isys_video_set_streaming+0x89/0x100 [intel_ipu6_isys]
+[  335.383668]  start_streaming+0x2a6/0x7b0 [intel_ipu6_isys]
+[  335.383677]  ? buf_queue+0x108/0x2f0 [intel_ipu6_isys]
+[  335.383686]  ? vb2_start_streaming+0x63/0x130 [videobuf2_common]
+[  335.383694]  vb2_start_streaming+0x63/0x130 [videobuf2_common]
+[  335.383700]  vb2_core_streamon+0x98/0xf0 [videobuf2_common]
+[  335.383706]  ? vb2_ioctl_streamon+0x15/0x60 [videobuf2_v4l2]
+[  335.383712]  __video_do_ioctl+0x3b3/0x420 [videodev]
+[  335.383730]  video_usercopy+0x1ec/0x820 [videodev]
+[  335.383745]  ? __pfx___video_do_ioctl+0x10/0x10 [videodev]
+[  335.383761]  v4l2_ioctl+0x4d/0x60 [videodev]
+[  335.383776]  __x64_sys_ioctl+0x96/0xe0
+[  335.383781]  do_syscall_64+0xc4/0x550
+[  335.383786]  ? v4l2_ioctl+0x4d/0x60 [videodev]
+[  335.383799]  ? __x64_sys_ioctl+0x96/0xe0
+[  335.383802]  ? do_syscall_64+0x101/0x550
+[  335.383805]  ? do_syscall_64+0x101/0x550
+[  335.383808]  ? do_syscall_64+0x278/0x550
+[  335.383811]  ? do_syscall_64+0x35/0x550
+[  335.383814]  entry_SYSCALL_64_after_hwframe+0x76/0x7e
+[  335.383817] RIP: 0033:0x7fe27111881b
+[  335.383846] Code: 00 48 89 44 24 18 31 c0 48 8d 44 24 60 c7 04 24 10 00 00 00 48 89 44 24 08 48 8d 44 24 20 48 89 44 24 10 b8 10 00 00 00 0f 05 <89> c2 3d 00 f0 ff ff 77 1c 48 8b 44 24 18 64 48 2b 04 25 28 00 00
+[  335.383849] RSP: 002b:00007ffee0c8cee0 EFLAGS: 00000246 ORIG_RAX: 0000000000000010
+[  335.383852] RAX: ffffffffffffffda RBX: 00007ffee0c912b0 RCX: 00007fe27111881b
+[  335.383854] RDX: 00007ffee0c8d02c RSI: 0000000040045612 RDI: 0000000000000003
+[  335.383856] RBP: 00007ffee0c90f00 R08: 0000000000000003 R09: 0000000000018000
+[  335.383858] R10: 0000000000000001 R11: 0000000000000246 R12: 00007ffee0c91530
+[  335.383860] R13: 00007ffee0c8d150 R14: 0000000000000000 R15: 0000000000000001
+[  335.383863]  </TASK>
+[  335.383865] ---[ end trace 0000000000000000 ]---
+[  337.403860] intel_ipu6_isys.isys intel_ipu6.isys.40: stream stop time out
+[  337.404026] intel_ipu6_isys.isys intel_ipu6.isys.40: stream close error: 3
+[  337.404296] intel_ipu6_isys.isys intel_ipu6.isys.40: stream on Intel IPU6 CSI2 1 failed with -121

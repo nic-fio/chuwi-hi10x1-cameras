@@ -1,0 +1,4 @@
+gc8034 2-0037 -> Intel IPU6 CSI2 1 -> Intel IPU6 ISYS Capture 8 (/dev/video8)
+		VIDIOC_STREAMON returned -1 (Remote I/O error)
+/home/nicfio/Documenti/INTEL-CAMERA/data/sospensione-senza-20261206-204759/B-gc8034.raw — 0 byte, 5 fotogrammi da 3264x2448
+per guardarli:  scripts/raw-to-png.py /home/nicfio/Documenti/INTEL-CAMERA/data/sospensione-senza-20261206-204759/B-gc8034.raw 3264 2448 rggb

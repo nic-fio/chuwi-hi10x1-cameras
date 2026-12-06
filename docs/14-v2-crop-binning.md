@@ -594,3 +594,24 @@ Message-ID della lettera: <20261012143443.34897-1-nicfio@gmail.com> (letto
 dalle intestazioni della mail in Posta inviata; patch 1-7: -2 ... -8).
 lore e patchwork rispondono con un controllo anti-bot
 (Anubis) ai comandi automatici: da guardare nel browser.
+
+## 6 dicembre 2026: sospensione S3 (correzione locale, nessun invio)
+
+Difetto segnalato dalla sessione CHUWI-ANDROID: con il subdev del dw9714
+aperto il GC8034 resta runtime-active (device link di ipu-bridge); in S3 perde
+l'alimentazione e al risveglio dà -121. Correzione: `DEFINE_RUNTIME_DEV_PM_OPS`
+nei due driver (come hi556 e ov13b10).
+
+- Kernel di prova su media next (7.4.0-rc1-intelcam-debug-sosp), S3 «deep».
+  Senza correzione: caso B (VCM aperto) GC8034 0 byte e -121. Con correzione:
+  A, B, C tutti OK. Dati: data/sospensione-senza-20261206-204759,
+  data/sospensione-con-20261206-204936. Consumo non misurato (tablet
+  alimentato dal monitor esterno).
+- Script: scripts/prova-sospensione.sh; scripts/v2/scambia-modulo.sh ora
+  crea updates/ e ricollega il VCM (il device link lo stacca all'unbind del
+  sensore e nessuno lo ricollega).
+- Statica sul tablet (scripts/verifica-driver-v3.sh, in ~/verifica-v3):
+  W=1, sparse, smatch, i386, coccinelle, checkpatch puliti sulle 5 patch.
+- Ramo server driver-v3-msg (senza Assisted-by, abolito upstream il 13/10).
+- Nessun invio: la v2 era stata ritirata il 13/10 (docs/12). La correzione
+  resta per il tablet e per la sessione CHUWI-ANDROID.
