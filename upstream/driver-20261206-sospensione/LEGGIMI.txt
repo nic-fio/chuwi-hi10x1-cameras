@@ -1,0 +1,5 @@
+Driver GC5035/GC8034 al 6/12/2026: le patch 1, 2, 4, 5, 7 della v2 (ritirata
+il 13/10) con la correzione per la sospensione S3 nelle patch 1 e 2
+(DEFINE_RUNTIME_DEV_PM_OPS). Non inviate in lista. Base: media next
+52fec895d, dove le patch ipu-bridge 3/7 e 6/7 della v2 sono gia' entrate.
+Prove: docs/14 (6 dicembre). Statica: scripts/verifica-driver-v3.sh.
