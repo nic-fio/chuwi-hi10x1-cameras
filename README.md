@@ -68,7 +68,7 @@ entrambi, e il 46° fallisce anche su tutti i driver di sensore mainline
 recenti. Prove e misure in **`docs/08-prova-hardware.md`**.
 
 Questo **non** e' il traguardo: e' il passaggio intermedio descritto qui sopra.
-Il codice gira con patch locali, non e' nel tree di Linus.
+I driver girano con patch locali, non sono nel tree di Linus.
 
 **Riverificato il 2026-08-12**, su una macchina ripartita da zero: chip ID,
 frame rate previsto = misurato, `v4l2-compliance` 45/1, tutto identico
@@ -76,14 +76,21 @@ frame rate previsto = misurato, `v4l2-compliance` 45/1, tutto identico
 difetti di mainline**, nessuno dei due nostro, che questi driver rendono
 raggiungibili qui per la prima volta: entrambi fanno oopsare il kernel quando
 un sensore viene tolto mentre qualcuno lo sta usando. Sono **A1** e **A2** di
-`docs/09-revisione-preinvio.md`, con due patch pronte in `patches/wip/`.
+`docs/09-revisione-preinvio.md`, con due patch in `patches/wip/`. La correzione
+di A2 e' stata ritirata il 2026-10-13 insieme ai driver.
 
 **2026-11-12 — prime patch accettate upstream.** Le due voci di `ipu-bridge`
 della serie driver v2 (patch 3/7 e 6/7, inviata il 2026-10-12) sono state
-accettate dai manutentori di linux-media e il 2026-11-14 Sakari Ailus le ha
-committate nel ramo `next` di media.git. Attese nel tree di Linus con la
-**7.5** (merge window di gennaio 2027). Le altre cinque patch (i due driver,
-crop e binning) non erano nella notifica: il loro stato e' ancora aperto. Dettagli in `docs/11-osservazioni-review.md`.
+accettate dai manutentori di linux-media. Sono nel tree di Linus dal 2026-12-22
+e usciranno con la **7.5**. Dettagli in `docs/11-osservazioni-review.md`.
+
+**I due driver cercano un nuovo responsabile.** Le altre cinque patch (i due
+driver, crop e binning) sono state ritirate il 2026-10-13: sono state scritte
+con l'aiuto di un'AI, e io non sono uno sviluppatore, quindi non posso
+rispondere di quel codice. Chi conosce questi sensori puo' prenderle in mano o
+ripartire da zero. La versione piu' recente e' in
+`upstream/driver-20261206-sospensione/`. Ho il tablet e posso fare qualsiasi
+prova serva su questo hardware.
 
 Cinque semafori, aggiornati da `collect-diag.sh` (`data/20260811-201501/`):
 
@@ -92,8 +99,8 @@ Cinque semafori, aggiornati da `collect-diag.sh` (`data/20260811-201501/`):
 | 1 | `pinctrl-alderlake` compilato | **OK** | risolto dal kernel Debian |
 | 2 | `gpiochip` presente | **OK** | conseguenza di 1 |
 | 3 | `INT3472:01/:02` agganciati | **OK** | conseguenza di 1 |
-| 4 | `ipu-bridge` conosce i `GCTI*` | KO | **upstream** — Serie 3; accettato 2026-11-12, in media.git/next dal 2026-11-14, atteso in 7.5 |
-| 5 | driver `gc5035`/`gc8034` presenti | KO | **upstream** — Serie 1 e 2 |
+| 4 | `ipu-bridge` conosce i `GCTI*` | KO | **upstream** — Serie 3; nel tree di Linus dal 2026-12-22, esce con la 7.5 |
+| 5 | driver `gc5035`/`gc8034` presenti | KO | **upstream** — Serie 1 e 2; ritirate il 2026-10-13, cercano un responsabile |
 
 I semafori 1-3 erano un difetto del kernel 7.0 compilato a mano, **non**
 materiale da mandare a mainline: `CONFIG_PINCTRL_ALDERLAKE` e' in mainline
