@@ -759,3 +759,15 @@ Il contenuto è identico a quello inviato: `GCTI5035` con 175200000 e
 422400000, `GCTI8034` con 268800000. Le mail non riportano gli SHA dei
 commit: si ricavano a gennaio con i comandi qui sopra. Le altre cinque
 patch della serie (1/7, 2/7, 4/7, 5/7, 7/7) restano aperte.
+
+
+## NEL TREE DI LINUS — 2026-12-22
+
+Le due patch sono entrate con il merge `media/v7.5-1` (`36a892d0dc`) e
+usciranno con la 7.5:
+
+- `082ad1bdb4f3` — v2 3/7 media: ipu-bridge: Add GalaxyCore GC5035 and GC8034
+- `55271157078b` — v2 6/7 media: ipu-bridge: Add the GC5035 binning link frequency
+
+Le altre cinque patch erano state ritirate il 2026-10-13 (quindi non sono
+aperte, come scritto sopra) e cercano un responsabile: vedi `README.md`.
