@@ -42,11 +42,15 @@ as out-of-tree modules.
 
 **2026-11-12 — first patches accepted upstream.** The two `ipu-bridge` entries
 of the v2 driver series (patches 3/7 and 6/7, sent on 2026-10-12) were accepted
-by the linux-media maintainers, and on 2026-11-14 Sakari Ailus committed them
-to the `next` branch of media.git. They are expected in Linus' tree with **7.5**
-(January 2027 merge window). The other five patches (the two
-drivers, crop and binning) were not in the notification; their status is still
-open.
+by the linux-media maintainers. They were merged into Linus' tree on 2026-12-22
+and will be released with **7.5**.
+
+**The two drivers are looking for a new owner.** The other five patches (the two
+drivers, crop and binning) were withdrawn on 2026-10-13: they were written with
+the help of an AI, and I am not a developer, so I cannot answer for that code.
+Anyone who knows these sensors is welcome to take it over or to start from
+scratch. The latest version is in `upstream/driver-20261206-sospensione/`. I own
+the tablet and can run any test needed on it.
 
 ## Two mainline bugs found on the way, with patches
 
@@ -66,7 +70,7 @@ the disassembly that identifies the pointer, is in **`FINDINGS.en.md`**.
 
 Both patches compile against 7.2-rc7, apply cleanly, carry a `Fixes:` tag, and
 `checkpatch --strict` is clean on them. Both were sent to linux-media on
-2026-08-12.
+2026-08-12. The A2 fix was withdrawn on 2026-10-13 together with the drivers.
 
 ## Reproducing this
 
